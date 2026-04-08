@@ -1,32 +1,39 @@
-# LostLock 🔐
+# LostLock
 
-LostLock is a QR-based wallet recovery platform designed to help people recover lost wallets securely and efficiently.
+A secure QR-based wallet recovery system that enables lost wallets to be returned to their owners without exposing personal data.
 
-## Problem
+---
 
-Every year thousands of physical wallets are lost with important documents like ID cards, driving licenses, and bank cards.  
-Most wallets never return to their owners because there is no simple recovery mechanism.
+## Overview
 
-## Solution
+LostLock is designed to solve a common real-world problem: recovering lost wallets that contain critical documents such as ID cards, bank cards, and licenses.
 
-LostLock provides a QR code attached to a wallet that allows finders to contact the wallet owner without exposing sensitive personal data.
+Traditional methods rely on manual identification, which often fails due to privacy concerns or lack of contact information.
 
-When a finder scans the QR code:
+LostLock introduces a **privacy-preserving recovery system** using QR technology.
 
-1. They reach the LostLock platform
-2. The system identifies the wallet
-3. The owner receives a recovery notification
-4. Secure contact is established
+---
 
-This creates a **privacy-preserving wallet recovery system**.
-
-## Features
+## Key Features
 
 • QR-based wallet identification  
-• Secure document storage  
-• Recovery notifications  
-• Privacy-first design  
-• Lost wallet reporting system
+• Secure owner verification  
+• Encrypted document storage  
+• Real-time recovery notification  
+• Privacy-first communication channel  
+
+---
+
+## System Workflow
+
+1. User registers wallet in the platform  
+2. Unique QR code is generated  
+3. QR code is attached to wallet  
+4. Finder scans the code  
+5. LostLock notifies the wallet owner  
+6. Owner securely reconnects with finder
+
+---
 
 ## Tech Stack
 
@@ -41,23 +48,27 @@ Database
 MongoDB
 
 Other Tools  
-QR Code API  
-REST APIs
+REST APIs  
+QR Generation Libraries
+
+---
 
 ## Architecture
 
-User registers wallet →  
-QR code generated →  
-QR attached to wallet →  
-Finder scans QR →  
-System notifies owner.
+Client → API Gateway → Backend Services → Database
+
+The platform follows a modular architecture allowing future integration with mobile applications and notification services.
+
+---
 
 ## Future Improvements
 
 • Mobile app integration  
 • GPS-based recovery alerts  
-• Wallet recovery analytics  
-• Multi-language support
+• Anonymous chat between finder and owner  
+• Recovery analytics dashboard
+
+---
 
 ## Author
 
@@ -67,6 +78,9 @@ Computer Engineering — IET DAVV
 GitHub  
 https://github.com/parimeena404
 
+---
+
 ## License
 
+This project is licensed under the MIT License.
 MIT License
